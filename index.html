@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shah Leo Travel Advisor · Visa Consulting · Lahore</title>
+  <meta name="description" content="Shah Leo Travel Advisor — visa consulting and travel planning from Gulberg III, Lahore. Rated 4.6 on Google." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+  </div>
+
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <img src="assets/logo.png" alt="" class="loader__logo" />
+      <div class="loader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__brand" data-magnetic>
+      <img src="assets/logo.png" alt="Shah Leo Travel Advisor" />
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="practice.html" data-nav="practice">Practice</a>
+      <a href="services.html" data-nav="services">Services</a>
+      <a href="routes.html" data-nav="routes">Routes</a>
+      <a href="testimonials.html" data-nav="testimonials">Testimonials</a>
+      <a href="visit.html" data-nav="visit">Visit</a>
+    </nav>
+    <a href="consultation.html" class="nav__cta" data-magnetic data-nav="consultation">Book consultation</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="nav-panel" id="navPanel" hidden>
+    <a href="practice.html" data-nav="practice">Practice</a>
+    <a href="services.html" data-nav="services">Services</a>
+    <a href="routes.html" data-nav="routes">Routes</a>
+    <a href="testimonials.html" data-nav="testimonials">Testimonials</a>
+    <a href="visit.html" data-nav="visit">Visit</a>
+    <a href="consultation.html" data-nav="consultation">Book consultation</a>
+  </div>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2400&q=80"
+          alt="Aircraft wing above clouds at dawn"
+          class="hero__img"
+          data-speed="0.35"
+        />
+        <div class="hero__veil"></div>
+      </div>
+      <div class="hero__content">
+        <img src="assets/logo-mark.png" alt="" class="hero__mark" data-reveal />
+        <h1 class="hero__title" data-split aria-label="Shah Leo Travel Advisor">
+          <span class="line"><span>Shah Leo</span></span>
+          <span class="line"><span>Travel Advisor</span></span>
+        </h1>
+        <p class="hero__lede" data-reveal>
+          Visa files prepared with care — from Eden Towers, Gulberg III, Lahore.
+        </p>
+        <div class="hero__actions" data-reveal>
+          <a href="consultation.html" class="btn btn--light" data-magnetic>Book a consultation</a>
+          <a href="services.html" class="btn btn--ghost" data-magnetic>What we handle</a>
+        </div>
+      </div>
+      <div class="hero__meta">
+        <div class="hero__hours" data-hours>
+          <span class="pulse"></span>
+          Open · 09:00 – 18:00
+        </div>
+        <button class="hero__scroll" data-scroll-to="#practice" aria-label="Scroll down">
+          <i></i>
+        </button>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Schengen</span><span>United Kingdom</span><span>United Arab Emirates</span><span>Turkey</span>
+        <span>United States</span><span>Canada</span><span>Malaysia</span><span>Thailand</span>
+        <span>Schengen</span><span>United Kingdom</span><span>United Arab Emirates</span><span>Turkey</span>
+        <span>United States</span><span>Canada</span><span>Malaysia</span><span>Thailand</span>
+      </div>
+    </div>
+
+    <section class="practice" id="practice">
+      <div class="practice__grid">
+        <div class="practice__copy">
+          <p class="section-label" data-reveal>The practice</p>
+          <h2 class="display" data-split>
+            <span class="line"><span>Precision for</span></span>
+            <span class="line"><span>every application.</span></span>
+          </h2>
+          <p class="body-lg" data-reveal>
+            From Office 508 in Eden Towers, we prepare visa files, align documents, and map travel that reads cleanly at the counter — without the rush, guesswork, or recycled checklists.
+          </p>
+          <ul class="practice__stats" data-reveal>
+            <li>
+              <strong>4.6</strong>
+              <span>Average rating</span>
+            </li>
+            <li>
+              <strong>48</strong>
+              <span>Google reviews</span>
+            </li>
+            <li>
+              <strong>508</strong>
+              <span>Eden Towers · 5th floor</span>
+            </li>
+          </ul>
+        </div>
+        <div class="practice__visual" data-parallax>
+          <img
+            src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1400&q=80"
+            alt="Passport and boarding pass on a travel desk"
+          />
+          <div class="practice__frame"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="services__head">
+        <p class="section-label" data-reveal>Services</p>
+        <h2 class="display" data-split>
+          <span class="line"><span>What we take</span></span>
+          <span class="line"><span>off your desk.</span></span>
+        </h2>
+        <a class="voices__link" href="services.html" data-reveal>Full services page →</a>
+      </div>
+
+      <div class="services__list">
+        <article class="service" data-service>
+          <div class="service__index">01</div>
+          <div class="service__body">
+            <h3>Visa consulting</h3>
+            <p>Document checklists, cover letters, form review, and appointment timing for tourist, business, and family travel.</p>
+          </div>
+          <div class="service__media">
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80" alt="Documents arranged for review" />
+          </div>
+        </article>
+        <article class="service" data-service>
+          <div class="service__index">02</div>
+          <div class="service__body">
+            <h3>Flight & hotel support</h3>
+            <p>Reservations structured for embassy requirements — clear, dated, and consistent with the rest of your file.</p>
+          </div>
+          <div class="service__media">
+            <img src="https://images.unsplash.com/photo-1570710891163-6d3b5c47248b?auto=format&fit=crop&w=900&q=80" alt="Commercial aircraft on the tarmac" />
+          </div>
+        </article>
+        <article class="service" data-service>
+          <div class="service__index">03</div>
+          <div class="service__body">
+            <h3>Itinerary planning</h3>
+            <p>Day-by-day routes that match your dates, cities, and purpose of travel — written for both you and the visa desk.</p>
+          </div>
+          <div class="service__media">
+            <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=900&q=80" alt="Map and compass for trip planning" />
+          </div>
+        </article>
+        <article class="service" data-service>
+          <div class="service__index">04</div>
+          <div class="service__body">
+            <h3>Group & family files</h3>
+            <p>Coordinated applications for families and small groups so names, addresses, and supporting papers stay aligned.</p>
+          </div>
+          <div class="service__media">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=80" alt="Open road through mountain landscape" />
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="routes" id="routes">
+      <div class="routes__head">
+        <p class="section-label" data-reveal>Routes we know</p>
+        <h2 class="display" data-split>
+          <span class="line"><span>Destinations that</span></span>
+          <span class="line"><span>fill our desks.</span></span>
+        </h2>
+        <a class="voices__link" href="routes.html" data-reveal style="color:var(--gold-soft)">All routes →</a>
+      </div>
+
+      <div class="routes__rail" id="routesRail">
+        <article class="route">
+          <div class="route__img">
+            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1200&q=80" alt="Paris rooftops at dusk" />
+          </div>
+          <div class="route__meta">
+            <span>01</span>
+            <h3>Schengen Europe</h3>
+            <p>France · Italy · Germany · Spain</p>
+          </div>
+        </article>
+        <article class="route">
+          <div class="route__img">
+            <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80" alt="London skyline along the Thames" />
+          </div>
+          <div class="route__meta">
+            <span>02</span>
+            <h3>United Kingdom</h3>
+            <p>Visitor · Business · Family</p>
+          </div>
+        </article>
+        <article class="route">
+          <div class="route__img">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80" alt="Dubai skyline at golden hour" />
+          </div>
+          <div class="route__meta">
+            <span>03</span>
+            <h3>United Arab Emirates</h3>
+            <p>Dubai · Abu Dhabi</p>
+          </div>
+        </article>
+        <article class="route">
+          <div class="route__img">
+            <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=1200&q=80" alt="Istanbul mosque and skyline" />
+          </div>
+          <div class="route__meta">
+            <span>04</span>
+            <h3>Turkey</h3>
+            <p>Istanbul · Antalya · Cappadocia</p>
+          </div>
+        </article>
+        <article class="route">
+          <div class="route__img">
+            <img src="https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=1200&q=80" alt="New York City skyline" />
+          </div>
+          <div class="route__meta">
+            <span>05</span>
+            <h3>North America</h3>
+            <p>United States · Canada</p>
+          </div>
+        </article>
+      </div>
+      <p class="routes__hint" data-reveal>Drag or scroll sideways</p>
+    </section>
+
+    <section class="voices" id="testimonials">
+      <div class="voices__head">
+        <p class="section-label" data-reveal>Testimonials</p>
+        <h2 class="display" data-split>
+          <span class="line"><span>Client</span></span>
+          <span class="line"><span>testimonials.</span></span>
+        </h2>
+        <a class="voices__link" href="testimonials.html" data-reveal>All testimonials →</a>
+      </div>
+
+      <div class="testimonial-grid">
+        <article class="testimonial-card" data-reveal>
+          <div class="testimonial-card__stars" aria-label="5 out of 5 stars"><span></span><span></span><span></span><span></span><span></span></div>
+          <p>“I would like to extend my sincere gratitude to your staff for their exceptional work and professionalism. It is rare to find a team that so consistently combines technical expertise with such a helpful, proactive attitude.”</p>
+          <footer><cite>Waseem Raja</cite><span>Google review</span></footer>
+        </article>
+        <article class="testimonial-card" data-reveal>
+          <div class="testimonial-card__stars" aria-label="5 out of 5 stars"><span></span><span></span><span></span><span></span><span></span></div>
+          <p>“They guys are honest and committed to their words. I couldn’t pursue with them due to some personal reasons whereas I had transferred them amount in advance which they reverted me without asking. Awesome team.”</p>
+          <footer><cite>Suhail Pervaiz</cite><span>Google review</span></footer>
+        </article>
+        <article class="testimonial-card testimonial-card--score" data-reveal>
+          <div class="testimonial-card__score">4.6</div>
+          <div class="testimonial-card__stars" aria-label="4.6 out of 5 stars"><span></span><span></span><span></span><span></span><span class="is-half"></span></div>
+          <p>Visa consulting service · Gulberg III, Lahore</p>
+          <a href="https://maps.app.goo.gl/F5ZwiHc5emwoRtVFA" target="_blank" rel="noopener">Open in Google Maps</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="visit__media">
+        <img
+          src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80"
+          alt="Quiet hotel corridor suggesting polished service"
+          data-speed="0.25"
+        />
+        <div class="visit__veil"></div>
+      </div>
+      <div class="visit__panel">
+        <p class="section-label section-label--light" data-reveal>Visit the office</p>
+        <h2 class="display display--light" data-split>
+          <span class="line"><span>Eden Towers,</span></span>
+          <span class="line"><span>Gulberg III.</span></span>
+        </h2>
+        <address class="visit__address" data-reveal>
+          Office no 508, 5th Floor<br />
+          Eden Towers, Block D1<br />
+          Gulberg III, Lahore, Pakistan<br />
+          <span>Plus code G86R+6G</span>
+        </address>
+        <dl class="visit__details" data-reveal>
+          <div>
+            <dt>Hours</dt>
+            <dd>Mon–Sat · 09:00 – 18:00<br />Sunday · Closed</dd>
+          </div>
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:+923044918845">+92 304 4918845</a></dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:shahleotravels@gmail.com">shahleotravels@gmail.com</a></dd>
+          </div>
+        </dl>
+        <div class="visit__actions" data-reveal>
+          <a class="btn btn--light" href="consultation.html" data-magnetic>Book a consultation</a>
+          <a class="btn btn--ghost-light" href="visit.html" data-magnetic>Office &amp; map</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <img src="assets/logo.png" alt="Shah Leo Travel Advisor" />
+      <p>Travel company · Visa consulting service</p>
+    </div>
+    <div class="footer__cols">
+      <div>
+        <h4>Pages</h4>
+        <a href="practice.html">Practice</a>
+        <a href="services.html">Services</a>
+        <a href="routes.html">Routes</a>
+        <a href="consultation.html">Consultation</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+923044918845">+92 304 4918845</a>
+        <a href="mailto:shahleotravels@gmail.com">shahleotravels@gmail.com</a>
+        <a href="visit.html">Visit the office</a>
+      </div>
+      <div>
+        <h4>Find us</h4>
+        <a href="https://maps.app.goo.gl/F5ZwiHc5emwoRtVFA" target="_blank" rel="noopener">Google Maps</a>
+        <a href="testimonials.html">Reviews</a>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year"></span> Shah Leo Travel Advisor</span>
+      <span>Lahore, Pakistan</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What We Handle · Shah Leo Travel Advisor</title>
+  <meta name="description" content="Visa consulting, flight and hotel support, itinerary planning, and group files from Shah Leo Travel Advisor." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"></div></div>
+  <div class="loader" id="loader"><div class="loader__inner"><img src="assets/logo.png" alt="" class="loader__logo" /><div class="loader__bar"><span></span></div></div></div>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__brand" data-magnetic><img src="assets/logo.png" alt="Shah Leo Travel Advisor" /></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="practice.html" data-nav="practice">Practice</a>
+      <a href="services.html" data-nav="services">Services</a>
+      <a href="routes.html" data-nav="routes">Routes</a>
+      <a href="testimonials.html" data-nav="testimonials">Testimonials</a>
+      <a href="visit.html" data-nav="visit">Visit</a>
+    </nav>
+    <a href="consultation.html" class="nav__cta" data-magnetic data-nav="consultation">Book consultation</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <div class="nav-panel" id="navPanel" hidden>
+    <a href="practice.html" data-nav="practice">Practice</a>
+    <a href="services.html" data-nav="services">Services</a>
+    <a href="routes.html" data-nav="routes">Routes</a>
+    <a href="testimonials.html" data-nav="testimonials">Testimonials</a>
+    <a href="visit.html" data-nav="visit">Visit</a>
+    <a href="consultation.html" data-nav="consultation">Book consultation</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__media">
+        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=2000&q=80" alt="Passport and travel documents" data-speed="0.28" />
+        <div class="page-hero__veil"></div>
+      </div>
+      <div class="page-hero__content">
+        <h1 class="display" data-split>
+          <span class="line"><span>What we</span></span>
+          <span class="line"><span>handle.</span></span>
+        </h1>
+        <p class="page-hero__lede" data-reveal>Four lines of work — each aimed at a clean file and a trip that holds together.</p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="service-list">
+        <article class="service-card">
+          <div class="service-card__media">
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80" alt="Documents for visa review" loading="lazy" />
+          </div>
+          <div>
+            <div class="service-card__index">01</div>
+            <h3>Visa consulting</h3>
+            <p>Document checklists, cover letters, form review, and appointment timing for tourist, business, and family travel. We align names, dates, and supporting papers before anything reaches the counter.</p>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-card__media">
+            <img src="https://images.unsplash.com/photo-1570710891163-6d3b5c47248b?auto=format&fit=crop&w=1200&q=80" alt="Commercial aircraft on the tarmac" loading="lazy" />
+          </div>
+          <div>
+            <div class="service-card__index">02</div>
+            <h3>Flight &amp; hotel support</h3>
+            <p>Reservations structured for embassy requirements — clear, dated, and consistent with the rest of your file. Useful when the visa desk asks for proof of stay and travel.</p>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-card__media">
+            <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1200&q=80" alt="Map for itinerary planning" loading="lazy" />
+          </div>
+          <div>
+            <div class="service-card__index">03</div>
+            <h3>Itinerary planning</h3>
+            <p>Day-by-day routes that match your dates, cities, and purpose of travel — written for both you and the visa desk, without padding or copy-paste templates.</p>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-card__media">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80" alt="Road through mountains" loading="lazy" />
+          </div>
+          <div>
+            <div class="service-card__index">04</div>
+            <h3>Group &amp; family files</h3>
+            <p>Coordinated applications for families and small groups so names, addresses, and supporting papers stay aligned across every traveller.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="cta-band">
+      <h2 data-reveal>Ready to start a file?</h2>
+      <div class="cta-band__actions" data-reveal>
+        <a href="consultation.html" class="btn btn--light" data-magnetic>Book a consultation</a>
+        <a href="visit.html" class="btn btn--ghost-light" data-magnetic>Visit the office</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <img src="assets/logo.png" alt="Shah Leo Travel Advisor" />
+      <p>Travel company · Visa consulting service</p>
+    </div>
+    <div class="footer__cols">
+      <div>
+        <h4>Pages</h4>
+        <a href="practice.html">Practice</a>
+        <a href="routes.html">Routes</a>
+        <a href="consultation.html">Consultation</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+923044918845">+92 304 4918845</a>
+        <a href="mailto:shahleotravels@gmail.com">shahleotravels@gmail.com</a>
+      </div>
+      <div>
+        <h4>Office</h4>
+        <p>508, Eden Towers<br />Gulberg III, Lahore</p>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year"></span> Shah Leo Travel Advisor</span>
+      <span>Lahore, Pakistan</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

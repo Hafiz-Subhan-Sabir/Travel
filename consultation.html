@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Consultation · Shah Leo Travel Advisor</title>
+  <meta name="description" content="Request a visa or travel consultation with Shah Leo Travel Advisor in Gulberg III, Lahore." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"></div></div>
+  <div class="loader" id="loader"><div class="loader__inner"><img src="assets/logo.png" alt="" class="loader__logo" /><div class="loader__bar"><span></span></div></div></div>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__brand" data-magnetic><img src="assets/logo.png" alt="Shah Leo Travel Advisor" /></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="practice.html" data-nav="practice">Practice</a>
+      <a href="services.html" data-nav="services">Services</a>
+      <a href="routes.html" data-nav="routes">Routes</a>
+      <a href="testimonials.html" data-nav="testimonials">Testimonials</a>
+      <a href="visit.html" data-nav="visit">Visit</a>
+    </nav>
+    <a href="consultation.html" class="nav__cta" data-magnetic data-nav="consultation">Book consultation</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <div class="nav-panel" id="navPanel" hidden>
+    <a href="practice.html" data-nav="practice">Practice</a>
+    <a href="services.html" data-nav="services">Services</a>
+    <a href="routes.html" data-nav="routes">Routes</a>
+    <a href="testimonials.html" data-nav="testimonials">Testimonials</a>
+    <a href="visit.html" data-nav="visit">Visit</a>
+    <a href="consultation.html" data-nav="consultation">Book consultation</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__media">
+        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2000&q=80" alt="Aircraft above clouds" data-speed="0.3" />
+        <div class="page-hero__veil"></div>
+      </div>
+      <div class="page-hero__content">
+        <p class="page-hero__crumb" data-reveal><a href="index.html">Home</a> · Consultation</p>
+        <h1 class="display" data-split>
+          <span class="line"><span>Book a</span></span>
+          <span class="line"><span>consultation.</span></span>
+        </h1>
+        <p class="page-hero__lede" data-reveal>Tell us where you’re headed. We’ll reply on WhatsApp with next steps for your file.</p>
+      </div>
+    </section>
+
+    <section class="page-section page-section--tight">
+      <div class="consult">
+        <aside class="consult__aside" data-reveal>
+          <h2 class="display" style="font-size: clamp(2rem, 4vw, 3rem)">Bring the destination. We’ll bring the checklist.</h2>
+          <p class="body-lg">Consultations cover tourist, business, and family travel. Office hours Mon–Sat, 09:00–18:00.</p>
+          <dl class="consult__meta">
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+923044918845">+92 304 4918845</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:shahleotravels@gmail.com">shahleotravels@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Office</dt>
+              <dd>508, Eden Towers, Gulberg III, Lahore</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd data-hours><span class="pulse"></span> 09:00 – 18:00</dd>
+            </div>
+          </dl>
+        </aside>
+
+        <form class="form" id="consultForm" data-reveal novalidate>
+          <div class="form__fields">
+            <div class="form__row form__row--2">
+              <label>Full name<input type="text" name="name" required autocomplete="name" placeholder="As on passport" /></label>
+              <label>Phone<input type="tel" name="phone" required autocomplete="tel" placeholder="+92 …" /></label>
+            </div>
+            <div class="form__row form__row--2">
+              <label>Destination
+                <select name="destination" required>
+                  <option value="" disabled selected>Select</option>
+                  <option>Schengen Europe</option>
+                  <option>United Kingdom</option>
+                  <option>United Arab Emirates</option>
+                  <option>Turkey</option>
+                  <option>United States</option>
+                  <option>Canada</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label>Service
+                <select name="service" required>
+                  <option value="" disabled selected>Select</option>
+                  <option>Visa consulting</option>
+                  <option>Flight &amp; hotel support</option>
+                  <option>Itinerary planning</option>
+                  <option>Group / family files</option>
+                </select>
+              </label>
+            </div>
+            <div class="form__row">
+              <label>Notes<textarea name="message" placeholder="Travel dates, travellers, or questions"></textarea></label>
+            </div>
+            <div class="form__actions">
+              <button type="submit" class="btn btn--ink" data-magnetic>Send on WhatsApp</button>
+              <a class="btn btn--ghost" href="mailto:shahleotravels@gmail.com" style="color:var(--ink);border-color:var(--line)" data-magnetic>Email instead</a>
+            </div>
+            <p class="form__note">Submitting opens WhatsApp with your details filled in. No account required on this site.</p>
+          </div>
+          <div class="form__success" role="status">
+            <h3 style="font-family:var(--font-display);font-size:1.75rem;margin-bottom:0.5rem">WhatsApp is ready.</h3>
+            <p class="body-lg">If the chat didn’t open, message us directly at <a href="https://wa.me/923044918845">+92 304 4918845</a>.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <img src="assets/logo.png" alt="Shah Leo Travel Advisor" />
+      <p>Travel company · Visa consulting service</p>
+    </div>
+    <div class="footer__cols">
+      <div>
+        <h4>Pages</h4>
+        <a href="services.html">Services</a>
+        <a href="routes.html">Routes</a>
+        <a href="consultation.html">Consultation</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+923044918845">+92 304 4918845</a>
+        <a href="mailto:shahleotravels@gmail.com">shahleotravels@gmail.com</a>
+      </div>
+      <div>
+        <h4>Office</h4>
+        <p>508, Eden Towers<br />Gulberg III, Lahore</p>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year"></span> Shah Leo Travel Advisor</span>
+      <span>Lahore, Pakistan</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
